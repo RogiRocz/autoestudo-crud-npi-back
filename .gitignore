@@ -1,33 +1,24 @@
-HELP.md
-target/
-!.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+# Arquivos de Build
+/target/
+/build/
 
-### STS ###
-.apt_generated
-.classpath
-.factorypath
+# Logs
+*.log
+
+# Arquivos de IDE
+.idea/
 .project
-.settings
-.springBeans
-.sts4-cache
-
-### IntelliJ IDEA ###
-.idea
-*.iws
+.classpath
+.settings/
 *.iml
-*.ipr
+*.iws
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
+# Arquivos do Sistema Operacional
+.DS_Store
+Thumbs.db
 
-### VS Code ###
-.vscode/
+# Arquivos de configuração local (para variáveis de ambiente)
+.env
+
+# Arquivos de perfil local do Spring
+/src/main/resources/application-local.properties
